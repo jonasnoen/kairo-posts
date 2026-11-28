@@ -628,6 +628,19 @@
           "tiktok"
         ],
         "mediaCommit": "7e22cd30221c7b1600c075204a8818fa4d3d2e6b"
+      },
+      "stats": {
+        "h48": {
+          "collectedAt": "2026-11-28T18:40+01:00",
+          "note": "erhoben nach ca. 47 h; IG-Fotowerte nicht abgefragt",
+          "tiktok": {
+            "views": 705,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "reach": null
+          }
+        }
       }
     },
     {
@@ -661,6 +674,28 @@
         ],
         "mediaCommit": "85f204cae13638a8d8927f5423a47d514216c497"
       }
+    },
+    {
+      "id": "K012",
+      "date": "2026-11-28",
+      "type": "reel",
+      "format": "K5 Krasser Kontrast (mit Größen-Reaktion)",
+      "scene": "winziger rosa Tee-Salon in italienischer Altstadt, Spitzenvorhänge, Blümchen-Porzellan; Kairo (offene Locs, offenes cremefarbenes Leinenhemd, braune Bundfaltenhose, Gold-/Perlenketten, Farbspuren, Strohhut auf dem Tisch, Skizzenbuch) nippt an winziger Porzellantasse; Kellnerin (weiß, blond, Mitte 20) lacht, zwei Frauen staunen; er steht auf und überragt die Kellnerin, sie schaut hoch",
+      "sceneTag": "tee-salon-hell",
+      "file": "posts/K012/reel.mp4",
+      "music": "assets/music/songs/bad-bunny-chencho-corleone-me-porto-bonito.m4a",
+      "hook": "Just here for tea... / ...the cups weren't ready",
+      "caption": "Just here for tea. The cups weren't ready for me. ☕📏\nWhat would you have served me?\n\n#artist #tallguy #aura #teatime",
+      "tiktokTitle": "Just here for tea… the cups weren't ready for me ☕📏",
+      "costUsd": 1.74,
+      "costNote": "2 Startbilder Gemini 3 Pro 2K (Collage) je 0,30 + Kling 3 Pro 10 s 1080p 1,13; 2. Startbild → Vorrat S007",
+      "generationIds": {
+        "start": "5wdYhkBYCiPZ5EvjXhJZ",
+        "startNode": "HsU26rtYO8Lhhdz08rBh",
+        "video": "P6N8b77WDmQYGHBkOy4i",
+        "videoNode": "vUGnLzw1OxIjzCxGj0JW"
+      },
+      "status": "sending"
     }
   ],
   "stock": [
@@ -725,6 +760,16 @@
       "scene": "Kunstbedarf-Laden, Verkäuferin und Kundin staunen, Strohhut, cremefarbenes Leinenhemd, Pinsel und Farbtuben in der Hand (4:5-Ausschnitt aus dem K011-Startbild, gleiche Szene wie K011 – nicht am 28.11. posten)",
       "format": "K1 Reaktion auf Größe, hell",
       "generationId": "NCqq9H1Ejb3tBfhbXrcS",
+      "status": "stock"
+    },
+    {
+      "id": "S007",
+      "file": "posts/stock/S007.jpg",
+      "date": "2026-11-28",
+      "sceneTag": "tee-salon-hell",
+      "scene": "rosa Tee-Salon, sitzt mit Porzellantasse und Skizzenbuch, Kellnerin lacht, zwei Frauen im Hintergrund, Strohhut auf dem Tisch (gleiche Szene wie K012 – nicht am 29.11. posten; kleine rosa Schrift auf der Schürze)",
+      "format": "K5 Krasser Kontrast, hell",
+      "generationId": "XoagRNM49bilLpM07DKX",
       "status": "stock"
     }
   ],
