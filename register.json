@@ -740,7 +740,23 @@
       "tiktokTitle": "Half in the light. Half in the dark. Both are me.",
       "costUsd": 0.0,
       "costNote": "Vorrat-Bild S004 (Kosten bereits bei K009 erfasst), TikTok-Zoom-Video per ffmpeg",
-      "status": "sending"
+      "status": "scheduled",
+      "metricool": {
+        "instagram": {
+          "id": 446631608,
+          "uuid": "-6230547806065112074"
+        },
+        "tiktok": {
+          "id": 446631650,
+          "uuid": "7036535659499900326"
+        },
+        "publishAt": "2026-11-29T19:30:00+01:00",
+        "networks": [
+          "instagram",
+          "tiktok"
+        ],
+        "mediaCommit": "b5429f0a6c9864ac09d92461309e08cca2a3c94f"
+      }
     }
   ],
   "stock": [
