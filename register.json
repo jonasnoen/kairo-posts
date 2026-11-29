@@ -673,6 +673,23 @@
           "tiktok"
         ],
         "mediaCommit": "85f204cae13638a8d8927f5423a47d514216c497"
+      },
+      "stats": {
+        "h48": {
+          "collectedAt": "2026-11-29T18:45+01:00",
+          "note": "erhoben nach ca. 47 h",
+          "instagram": {
+            "views": 142,
+            "reach": 107,
+            "avgWatchTimeS": 5.771,
+            "skipRate": 31.8
+          },
+          "tiktok": {
+            "views": 695,
+            "likes": 5,
+            "comments": 0
+          }
+        }
       }
     },
     {
@@ -706,6 +723,24 @@
         ],
         "mediaCommit": "1423ad3bd4526665cd3bfe776131902b289318d2"
       }
+    },
+    {
+      "id": "K013",
+      "date": "2026-11-29",
+      "type": "foto",
+      "format": "Vorrat-Foto (Signatur-Stil dunkel)",
+      "arm": "vorrat",
+      "scene": "Atelier nachts, Seitenlicht auf der Narbe, offene Locs, offenes cremefarbenes Leinenhemd, Gold-/Perlenketten, Pinsel in der Hand mit Ockerfarbe an den Fingern, Blick in die Kamera",
+      "sceneTag": "atelier-dunkel-narbe",
+      "stockId": "S004",
+      "file": "posts/K013/foto.jpg",
+      "tiktokFile": "posts/K013/tiktok.mp4",
+      "music": "assets/music/songs/baile-inolvidable-bad-bunny.m4a",
+      "caption": "Half in the light. Half in the dark. Both are me. 🖤\nWhich half do you see first?\n\n#artist #aura #painter #portrait",
+      "tiktokTitle": "Half in the light. Half in the dark. Both are me.",
+      "costUsd": 0.0,
+      "costNote": "Vorrat-Bild S004 (Kosten bereits bei K009 erfasst), TikTok-Zoom-Video per ffmpeg",
+      "status": "sending"
     }
   ],
   "stock": [
@@ -750,7 +785,8 @@
       "scene": "Atelier nachts, Seitenlicht auf der Narbe, offene Locs, cremefarbenes Leinenhemd, Ketten, Pinsel in der Hand (gleiche Szene wie K009 – nicht am 26.11. posten)",
       "format": "Signatur-Stil dunkel",
       "generationId": "wPj5G5jt7yWCauOjZknL",
-      "status": "stock"
+      "status": "used",
+      "usedBy": "K013"
     },
     {
       "id": "S005",
