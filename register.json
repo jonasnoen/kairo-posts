@@ -795,7 +795,17 @@
         "video": "2CHIMZyeFCgvPkr7QxdR",
         "videoNode": "dPGJsGz8pILDp8frJOoh"
       },
-      "status": "sending"
+      "status": "scheduled",
+      "metricool": {
+        "id": 448178460,
+        "uuid": "6568775103413833356",
+        "publishAt": "2026-11-30T19:30:00+01:00",
+        "networks": [
+          "instagram",
+          "tiktok"
+        ],
+        "mediaCommit": "7bdd9d039afcac89f666f2af30b891f50880aa65"
+      }
     }
   ],
   "stock": [
