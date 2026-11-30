@@ -722,6 +722,23 @@
           "tiktok"
         ],
         "mediaCommit": "1423ad3bd4526665cd3bfe776131902b289318d2"
+      },
+      "stats": {
+        "h48": {
+          "collectedAt": "2026-11-30T18:38+01:00",
+          "note": "erhoben nach ca. 47 h",
+          "instagram": {
+            "views": 199,
+            "reach": 139,
+            "avgWatchTimeS": 6.624,
+            "skipRate": 31.2
+          },
+          "tiktok": {
+            "views": 756,
+            "likes": 2,
+            "comments": 0
+          }
+        }
       }
     },
     {
@@ -757,6 +774,28 @@
         ],
         "mediaCommit": "b5429f0a6c9864ac09d92461309e08cca2a3c94f"
       }
+    },
+    {
+      "id": "K014",
+      "date": "2026-11-30",
+      "type": "reel",
+      "format": "K1 Reaktion auf Größe (Vorbild-Format)",
+      "scene": "Rezeption eines alten Boutique-Hotels in italienischer Altstadt, Tageslicht, Schlüsselbrett mit Messingschlüsseln, Kronleuchter; Kairo (Strohhut, offene Locs, offenes cremefarbenes Leinenhemd, braune Bundfaltenhose, Gold-/Perlenketten, Ringe, Ocker-/Schwarz-Farbspuren, Ledertasche und gerollte Leinwand) checkt ein; Rezeptionistin (weiß, Mitte 20, dunkelblond, Blazer) schaut hoch und lacht, vergisst den Schlüssel, Gästin mit Koffer staunt; er nimmt den Schlüssel und kommt mit ruhigem Lächeln auf die Kamera zu",
+      "sceneTag": "hotel-rezeption",
+      "file": "posts/K014/reel.mp4",
+      "music": "assets/music/songs/bad-bunny-nuevayol.m4a",
+      "hook": "Just checking in... / ...she forgot to hand me the key",
+      "caption": "Just checking in. She forgot to hand me the key. 🔑📏\nWhat room number would you give me? 👇\n\n#artist #tallguy #aura #hotel",
+      "tiktokTitle": "Just checking in… she forgot to hand me the key 🔑📏",
+      "costUsd": 1.74,
+      "costNote": "2 Startbilder Gemini 3 Pro 2K (Collage) je 0,30 (Variante A verworfen: barfuß, verzerrte Proportionen) + Kling 3 Pro 10 s 1080p 1,13",
+      "generationIds": {
+        "start": "CFRl9JupU5YnilLdEL1R",
+        "startNode": "1Sv33uBW8JaBnx85BKnz",
+        "video": "2CHIMZyeFCgvPkr7QxdR",
+        "videoNode": "dPGJsGz8pILDp8frJOoh"
+      },
+      "status": "sending"
     }
   ],
   "stock": [
@@ -832,6 +871,16 @@
       "scene": "rosa Tee-Salon, sitzt mit Porzellantasse und Skizzenbuch, Kellnerin lacht, zwei Frauen im Hintergrund, Strohhut auf dem Tisch (gleiche Szene wie K012 – nicht am 29.11. posten; kleine rosa Schrift auf der Schürze)",
       "format": "K5 Krasser Kontrast, hell",
       "generationId": "XoagRNM49bilLpM07DKX",
+      "status": "stock"
+    },
+    {
+      "id": "S008",
+      "file": "posts/stock/S008.jpg",
+      "date": "2026-11-30",
+      "sceneTag": "hotel-rezeption",
+      "scene": "Hotel-Rezeption, Rezeptionistin mit Messingschlüssel und Gästin schauen staunend hoch, Strohhut, cremefarbenes Leinenhemd, Ledertasche, gerollte Leinwand (4:5-Ausschnitt aus dem K014-Startbild, gleiche Szene wie K014 – nicht am 01.12. posten)",
+      "format": "K1",
+      "generationId": "CFRl9JupU5YnilLdEL1R",
       "status": "stock"
     }
   ],
