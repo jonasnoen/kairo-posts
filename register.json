@@ -538,6 +538,17 @@
             "shares": 0,
             "reach": null
           }
+        },
+        "d7": {
+          "collectedAt": "2026-12-01T18:45+01:00",
+          "note": "erhoben nach ca. 7 Tagen; IG-Fotowerte nicht abgefragt",
+          "tiktok": {
+            "views": 202,
+            "likes": 2,
+            "comments": 0,
+            "shares": 0,
+            "reach": null
+          }
         }
       }
     },
@@ -773,6 +784,19 @@
           "tiktok"
         ],
         "mediaCommit": "b5429f0a6c9864ac09d92461309e08cca2a3c94f"
+      },
+      "stats": {
+        "h48": {
+          "collectedAt": "2026-12-01T18:45+01:00",
+          "note": "erhoben nach ca. 47 h; IG-Fotowerte nicht abgefragt",
+          "tiktok": {
+            "views": 697,
+            "likes": 4,
+            "comments": 0,
+            "shares": 0,
+            "reach": null
+          }
+        }
       }
     },
     {
@@ -806,6 +830,24 @@
         ],
         "mediaCommit": "7bdd9d039afcac89f666f2af30b891f50880aa65"
       }
+    },
+    {
+      "id": "K015",
+      "date": "2026-12-01",
+      "type": "foto",
+      "format": "Vorrat-Foto (Signatur-Stil dunkel)",
+      "arm": "vorrat",
+      "scene": "altes Atelier nachts am offenen hohen Fenster, Straßenlaterne als warmes Licht, Skizzenbuch mit Kohle-Porträt, offene Locs, offenes cremefarbenes Leinenhemd, schwarze Bundfaltenhose, Gold-/Perlenketten, Kohlestift und Kohlespuren an der Hand, Blick in die Kamera",
+      "sceneTag": "fenster-nacht-skizze",
+      "stockId": "S005",
+      "file": "posts/K015/foto.jpg",
+      "tiktokFile": "posts/K015/tiktok.mp4",
+      "music": "assets/music/songs/wizkid-essence-ft-justin-bieber-tems.m4a",
+      "caption": "Some faces only show up after midnight. ✍️\nWho would you want me to draw?\n\n#artist #charcoal #sketchbook #aura",
+      "tiktokTitle": "Some faces only show up after midnight.",
+      "costUsd": 0.0,
+      "costNote": "Vorrat-Bild S005 (Kosten bereits bei K010 erfasst), TikTok-Zoom-Video per ffmpeg",
+      "status": "sending"
     }
   ],
   "stock": [
@@ -861,7 +903,8 @@
       "scene": "altes Atelier nachts am offenen Fenster, Skizzenbuch mit Kohle-Porträt, cremefarbenes Leinenhemd, Ketten, offene Locs (gleiche Szene wie K010 – nicht am 27.11. posten; Narbe nur auf der Wange, Braue weniger sichtbar)",
       "format": "Signatur-Stil dunkel",
       "generationId": "qRf2FwJSLHu3BLbpKFRS",
-      "status": "stock"
+      "status": "used",
+      "usedBy": "K015"
     },
     {
       "id": "S006",
