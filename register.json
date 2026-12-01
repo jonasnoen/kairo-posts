@@ -847,7 +847,23 @@
       "tiktokTitle": "Some faces only show up after midnight.",
       "costUsd": 0.0,
       "costNote": "Vorrat-Bild S005 (Kosten bereits bei K010 erfasst), TikTok-Zoom-Video per ffmpeg",
-      "status": "sending"
+      "status": "scheduled",
+      "metricool": {
+        "instagram": {
+          "id": 449792853,
+          "uuid": "-5454020100484677353"
+        },
+        "tiktok": {
+          "id": 449792896,
+          "uuid": "-1741839850253761106"
+        },
+        "publishAt": "2026-12-01T19:30:00+01:00",
+        "networks": [
+          "instagram",
+          "tiktok"
+        ],
+        "mediaCommit": "82a1e8e79ae9052ef00fae0cfe8979a21d3bcb48"
+      }
     }
   ],
   "stock": [
