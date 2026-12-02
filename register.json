@@ -601,6 +601,21 @@
             "likes": 0,
             "comments": 0
           }
+        },
+        "d7": {
+          "collectedAt": "2026-12-02T18:45+01:00",
+          "note": "erhoben nach ca. 7 Tagen (kumuliert)",
+          "instagram": {
+            "views": 11,
+            "reach": 6,
+            "avgWatchTimeS": 4.704,
+            "skipRate": 42.9
+          },
+          "tiktok": {
+            "views": 237,
+            "likes": 0,
+            "comments": 0
+          }
         }
       }
     },
@@ -829,6 +844,23 @@
           "tiktok"
         ],
         "mediaCommit": "7bdd9d039afcac89f666f2af30b891f50880aa65"
+      },
+      "stats": {
+        "h48": {
+          "collectedAt": "2026-12-02T18:45+01:00",
+          "note": "erhoben nach ca. 47 h",
+          "instagram": {
+            "views": 224,
+            "reach": 152,
+            "avgWatchTimeS": 6.818,
+            "skipRate": 35.8
+          },
+          "tiktok": {
+            "views": 728,
+            "likes": 9,
+            "comments": 0
+          }
+        }
       }
     },
     {
@@ -864,6 +896,33 @@
         ],
         "mediaCommit": "82a1e8e79ae9052ef00fae0cfe8979a21d3bcb48"
       }
+    },
+    {
+      "id": "K016",
+      "date": "2026-12-02",
+      "type": "reel",
+      "format": "K7 Aura-Satz (Sprechvideo, Signatur-Stil dunkel)",
+      "scene": "Bildhauer-Werkstatt nachts, fast schwarzer Hintergrund, unfertige Tonbüste auf Holzbock, warmes Seitenlicht auf der Narbenseite, offene Locs, ohne Hut, offenes schwarzes Leinenhemd, Gold-/Perlenketten, Ringe, getrocknete Tonspuren an den Händen",
+      "sceneTag": "bildhauer-dunkel",
+      "file": "posts/K016/reel.mp4",
+      "music": "assets/music/songs/feid-atl-jacob-luna.m4a",
+      "voice": "YAW (W1AnJtcAaGgoJirNXv4w)",
+      "spoken": "I don't talk much. I paint what I can't say. What do you never say out loud?",
+      "hook": "2.10m of silence.",
+      "caption": "I don't talk much. I paint what I can't say. 🎨\nWhat do you never say out loud?\n\n#artist #aura #sculptor #silence",
+      "tiktokTitle": "I don't talk much. I paint what I can't say.",
+      "costUsd": 2.07,
+      "costNote": "2 Startbilder 0,61 + 2 Stimmen 0,03 + Kling 6 s 0,68 + Sync 3 0,75; 2. Startbild → Vorrat S009",
+      "generationIds": {
+        "start": "cn5ptG8veAKHYahyULG1",
+        "startNode": "dMDBkORk9TDosrLkQXZf",
+        "voice": "1cQGhbx77ao5PUvA4UMr",
+        "kling": "oYuNTpqeMFTTKTTW98Hd",
+        "lipsync": "8dZP4WETfjow35jIcQ4q"
+      },
+      "status": "sending",
+      "planFor": null,
+      "stats": null
     }
   ],
   "stock": [
@@ -950,6 +1009,16 @@
       "scene": "Hotel-Rezeption, Rezeptionistin mit Messingschlüssel und Gästin schauen staunend hoch, Strohhut, cremefarbenes Leinenhemd, Ledertasche, gerollte Leinwand (4:5-Ausschnitt aus dem K014-Startbild, gleiche Szene wie K014 – nicht am 01.12. posten)",
       "format": "K1",
       "generationId": "CFRl9JupU5YnilLdEL1R",
+      "status": "stock"
+    },
+    {
+      "id": "S009",
+      "file": "posts/stock/S009.jpg",
+      "date": "2026-12-02",
+      "sceneTag": "bildhauer-dunkel",
+      "scene": "Bildhauer-Werkstatt nachts, Tonbüste im Hintergrund, Hand mit Tonspuren auf der Brust, offenes schwarzes Leinenhemd, Ketten, offene Locs (4:5-Ausschnitt aus 2. K016-Startbild, gleiche Szene wie K016 – nicht am 03.12. posten)",
+      "format": "Signatur-Stil dunkel",
+      "generationId": "TseS1H6yfMM4y9mADNGu",
       "status": "stock"
     }
   ],
