@@ -920,9 +920,19 @@
         "kling": "oYuNTpqeMFTTKTTW98Hd",
         "lipsync": "8dZP4WETfjow35jIcQ4q"
       },
-      "status": "sending",
+      "status": "scheduled",
       "planFor": null,
-      "stats": null
+      "stats": null,
+      "metricool": {
+        "id": 451367659,
+        "uuid": "482033453808438762",
+        "publishAt": "2026-12-02T19:30:00+01:00",
+        "networks": [
+          "instagram",
+          "tiktok"
+        ],
+        "mediaCommit": "544b2c03c709da5854e7b86595dcfea6db108cf5"
+      }
     }
   ],
   "stock": [
