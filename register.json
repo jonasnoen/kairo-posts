@@ -976,7 +976,23 @@
       "tiktokTitle": "Just came in for brushes… the whole shop stopped 🎨📏",
       "costUsd": 0.0,
       "costNote": "Vorrat-Bild S006 (Kosten bereits bei K011 erfasst), TikTok-Zoom-Video per ffmpeg",
-      "status": "sending"
+      "status": "scheduled",
+      "metricool": {
+        "instagram": {
+          "id": 452939076,
+          "uuid": "6999398547103301696"
+        },
+        "tiktok": {
+          "id": 452939114,
+          "uuid": "-2201850499696473831"
+        },
+        "publishAt": "2026-12-03T19:30:00+01:00",
+        "networks": [
+          "instagram",
+          "tiktok"
+        ],
+        "mediaCommit": "d7c61996ecd82d231c9f5dfbea31a3de7d8497ac"
+      }
     }
   ],
   "stock": [
@@ -1043,7 +1059,8 @@
       "scene": "Kunstbedarf-Laden, Verkäuferin und Kundin staunen, Strohhut, cremefarbenes Leinenhemd, Pinsel und Farbtuben in der Hand (4:5-Ausschnitt aus dem K011-Startbild, gleiche Szene wie K011 – nicht am 28.11. posten)",
       "format": "K1 Reaktion auf Größe, hell",
       "generationId": "NCqq9H1Ejb3tBfhbXrcS",
-      "status": "stock"
+      "status": "used",
+      "postId": "K017"
     },
     {
       "id": "S007",
