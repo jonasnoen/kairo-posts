@@ -666,6 +666,18 @@
             "shares": 0,
             "reach": null
           }
+        },
+        "d7": {
+          "collectedAt": "2026-12-03T18:45+01:00",
+          "note": "erhoben nach ca. 7 Tagen; IG-Fotowerte liefert Metricool nur als 0 (nicht verfügbar)",
+          "instagram": null,
+          "tiktok": {
+            "views": 708,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "reach": null
+          }
         }
       }
     },
@@ -895,6 +907,20 @@
           "tiktok"
         ],
         "mediaCommit": "82a1e8e79ae9052ef00fae0cfe8979a21d3bcb48"
+      },
+      "stats": {
+        "h48": {
+          "collectedAt": "2026-12-03T18:45+01:00",
+          "note": "erhoben nach ca. 47 h; IG-Fotowerte liefert Metricool nur als 0 (nicht verfügbar)",
+          "instagram": null,
+          "tiktok": {
+            "views": 719,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "reach": null
+          }
+        }
       }
     },
     {
@@ -933,6 +959,24 @@
         ],
         "mediaCommit": "544b2c03c709da5854e7b86595dcfea6db108cf5"
       }
+    },
+    {
+      "id": "K017",
+      "date": "2026-12-03",
+      "type": "foto",
+      "format": "Vorrat-Foto (K1 Reaktion auf Größe, hell)",
+      "arm": "vorrat",
+      "scene": "Kunstbedarf-Laden in Altstadt, Verkäuferin (Schürze) und Kundin schauen staunend zu ihm hoch, Strohhut, offene Locs, offenes cremefarbenes Leinenhemd, Bundfaltenhose, Gold-/Perlenketten, Pinsel und Farbtuben in der Hand, Farbspuren an den Händen",
+      "sceneTag": "kunstbedarf-kasse",
+      "stockId": "S006",
+      "file": "posts/K017/foto.jpg",
+      "tiktokFile": "posts/K017/tiktok.mp4",
+      "music": "assets/music/songs/myke-towers-lala.m4a",
+      "caption": "Just came in for brushes. Somehow the whole shop stopped. 🎨📏\nWhat should I paint with these?\n\n#artist #tallguy #aura #artsupplies",
+      "tiktokTitle": "Just came in for brushes… the whole shop stopped 🎨📏",
+      "costUsd": 0.0,
+      "costNote": "Vorrat-Bild S006 (Kosten bereits bei K011 erfasst), TikTok-Zoom-Video per ffmpeg",
+      "status": "sending"
     }
   ],
   "stock": [
